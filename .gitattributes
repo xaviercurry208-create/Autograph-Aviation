@@ -1,0 +1,4 @@
+# Preserve exact release bytes for the installer's integrity checks.
+* -text
+*.png binary
+*.zip binary
